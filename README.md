@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ***Important note***:
 
 This assignment is meant to be completed within **a maximum of 2 hours**.
@@ -88,3 +89,7 @@ As it stands, the server listens for requests to `/api`; to get this working in 
 
 
 If you want, I can now: (A) run a quick lint & start script check here, (B) help craft a short README/cover note you'll email with the repo, or (C) create a GitHub-ready commit history and push instructions.
+=======
+# Pi-Xcels-Project
+A movie app using node.js and react.js
+>>>>>>> 560f368b319e8085b1b5089617d1911b4a3624fe
