@@ -1,0 +1,18 @@
+.App { font-family: Arial, Helvetica, sans-serif; color: #222; }
+.App-header { background: linear-gradient(90deg,#0f172a,#0f3b6e); color: white; padding: 18px; }
+.App-header h1 { margin:0; font-size:20px; }
+.sub { margin:4px 0 0 0; font-size:12px; opacity:0.9; }
+.movie-list { padding:18px; max-width:1000px; margin: 18px auto; }
+.controls { display:flex; gap:8px; margin-bottom:12px; }
+.controls input { flex:1; padding:8px; border-radius:6px; border:1px solid #ddd; }
+.controls select { padding:8px; border-radius:6px; }
+.grid { display:grid; grid-template-columns: repeat(auto-fill,minmax(220px,1fr)); gap:12px; }
+.card { padding:12px; border-radius:8px; border:1px solid #eee; box-shadow: 0 2px 6px rgba(10,10,10,0.03); cursor:pointer; background:white; }
+.card-title { font-weight:700; margin-bottom:6px; }
+.card-meta { font-size:12px; color:#666; margin-bottom:8px; }
+.card-overview { font-size:13px; color:#333; }
+.pagination { display:flex; gap:12px; align-items:center; justify-content:center; padding:12px; }
+.modal { position:fixed; inset:0; background:rgba(0,0,0,0.5); display:flex; align-items:center; justify-content:center; }
+.modal-inner { background:white; padding:18px; border-radius:8px; max-width:900px; max-height:80vh; overflow:auto; }
+.raw-json { background:#f7f7f7; padding:8px; border-radius:6px; font-size:12px; }
+footer { text-align:center; padding:18px; }
